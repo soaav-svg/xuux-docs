@@ -1,0 +1,137 @@
+المسار_المذكور,المسار_المحلول,موجود_عند_SHA,التصنيف,قراءة,مسح,نسخ,ذكر,عينة_اختبار,الإشارات,الحكم,الملفات
+-001-01/README.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,scripts/lib/skip-baseline-scope.mjs
+-gemini-3-8-flash.md,,لا,FIXTURE_ONLY,0,0,0,0,1,1,عيّنة اختبار — ليست اعتماداً,tests/fixtures/project-memory/doc-25/wl-283.original.txt
+-plan.md,,لا,MENTION_ABSENT,0,0,0,3,0,3,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/docs/external-review-pack.test.mjs
+../../AGENTS.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/gen-unified-register.mjs
+../../sim/tpm/README.md,sim/tpm/README.md,نعم,ACCESS_EXISTS,1,0,0,0,0,1,اعتماد تنفيذ حقيقي,tests/sim/channel-poc.test.mjs
+../decisions/RISK-0054-freshness-source-decision.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/gen-unified-register.mjs
+///opt/xuux/operations/systemd/README.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/operations/systemd-production-unit.test.mjs
+02-baseline-audit.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/progress-facts.mjs;tests/tooling/progress-guard.test.mjs
+03-roadmap-to-100.md,,لا,MENTION_ONLY,0,0,0,6,0,6,ذكر فقط — لا اعتماد تنفيذ,scripts/progress-facts.mjs;src/royal-decision/attestations.mjs;src/royal-decision/contract.mjs;tests/tooling/progress-guard.test.mjs
+05-work-log.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-readiness.test.mjs;tests/tooling/progress-guard.test.mjs
+06-debt-register.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/gen-unified-register.mjs
+AGENTS.md,AGENTS.md,نعم,ACCESS_EXISTS,1,0,0,8,0,9,اعتماد تنفيذ حقيقي,scripts/gen-unified-register.mjs;scripts/guard-project-state.mjs;scripts/hooks/pre-push;tests/tooling/guard-project-state.test.mjs;tests/tooling/merge-status.test.mjs
+ARTICLES.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-constitution.mjs;scripts/render-constitution-docs.mjs
+FILE.md,,لا,MENTION_ABSENT,0,0,0,2,0,2,ذكر لمسار غير موجود — لا أثر تنفيذي,scripts/verify-data-preservation.mjs;scripts/verify-migrations.mjs
+GOVERNANCE_RULE.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-project-state.test.mjs;tests/tooling/merge-status.test.mjs
+HANDOFF.md,docs/HANDOFF.md,نعم,ACCESS_EXISTS,1,0,0,1,0,2,اعتماد تنفيذ حقيقي,scripts/guard-doc-counts.mjs;tests/tooling/guard-project-state.test.mjs
+INCIDENT_RESPONSE.md,,لا,MENTION_ONLY,0,0,0,3,0,3,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-incident-response-r13-mutations.test.mjs;tests/tooling/guard-incident-response-r13.test.mjs;tests/tooling/guard-incident-response-r14.test.mjs
+M11.04-round-3-model-council-report-gpt-5-6-terra.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,src/root-of-trust/state-manifest.mts
+M11.05-round-5-heading-correction.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/contract-rounds-consistency.test.mjs
+M11.06-round-2-plan.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/agents/agent-boundaries.test.mjs
+PRODUCT_BUILD_PLAN.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/transport/router.mjs
+PROJECT_STATUS.md,PROJECT_STATUS.md,نعم,ACCESS_EXISTS,9,0,2,87,7,105,اعتماد تنفيذ حقيقي,scripts/guard-doc-counts.mjs;scripts/guard-royal-decision.mjs;scripts/guard-status-freshness.mjs;scripts/lib/skip-baseline-scope.mjs;scripts/progress-facts.mjs;tests/external-review/ops-1-adversarial.test.mjs;tests/external-review/skip-baseline-scope.test.mjs;
+README.md,README.md,نعم,ACCESS_EXISTS,1,0,0,9,0,10,اعتماد تنفيذ حقيقي,scripts/guard-doc-counts.mjs;tests/sim/channel-poc.test.mjs;tests/tooling/guard-doc-counts.test.mjs;tests/tooling/guard-project-state.test.mjs;tests/tooling/merge-status.test.mjs;tests/tooling/scan-secrets.test.mjs
+REMAINING_WORK.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-incident-response.mjs;src/cost-capacity/cost-capacity.mjs;src/incident-response/incident-response.mjs;tests/incident-response/drill.test.mjs
+RISK-0054-freshness-source-decision.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,scripts/gen-unified-register.mjs
+ROOT_OF_TRUST.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,tests/docs/security-docs.test.mjs;tests/tooling/guard-doc-counts.test.mjs
+SECURITY.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,tests/docs/security-docs.test.mjs
+THREAT_MODEL.md,docs/THREAT_MODEL.md,نعم,ACCESS_EXISTS,1,0,0,0,0,1,اعتماد تنفيذ حقيقي,tests/fence/connection-map.test.mjs
+TRANSPORT.md,docs/TRANSPORT.md,نعم,ACCESS_EXISTS,2,0,0,0,0,2,اعتماد تنفيذ حقيقي,scripts/guard-transport.mjs;tests/tooling/pop-signing-proxy.test.mjs
+civilization/001-domain/probe-doc11-untracked.md,,لا,MENTION_ABSENT,0,0,0,2,0,2,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/repo/tracked-paths.test.mjs
+constitution/ARTICLES.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-constitution.mjs;scripts/render-constitution-docs.mjs
+council-membership-missing-raw-reports.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/contract-rounds-consistency.test.mjs
+delegation/2026-10-08-round-12-7-launch-brief.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/docs/external-review-pack.test.mjs
+doc.md,,لا,MENTION_ABSENT,0,0,0,2,0,2,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/tooling/scan-private-keys.test.mjs;tests/tooling/scan-secrets.test.mjs
+docs/AGENT_CONTAINMENT.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,src/identity/incident-register.mjs;tests/agents/agent-boundaries.test.mjs;tests/docs/agent-containment-claims.test.mjs
+docs/API_LAYER.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/api/gateway.mjs
+docs/AUDIT_LOG_VIEWER.md,docs/AUDIT_LOG_VIEWER.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-audit-viewer.mjs
+docs/CHAOS.md,docs/CHAOS.md,نعم,ACCESS_EXISTS,2,0,0,9,0,11,اعتماد تنفيذ حقيقي,scripts/chaos-drill.mjs;scripts/guard-chaos.mjs;tests/chaos/chaos.test.mjs
+docs/COST_CAPACITY.md,docs/COST_CAPACITY.md,نعم,ACCESS_EXISTS,1,0,0,3,0,4,اعتماد تنفيذ حقيقي,scripts/guard-cost-capacity.mjs
+docs/CRISIS_ROOM.md,docs/CRISIS_ROOM.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-crisis.mjs
+docs/CURRENT_STATE.md,,لا,MENTION_ONLY,0,0,0,12,1,13,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-doc-counts.mjs;tests/fixtures/project-memory/incident-255/wl-331.entry.txt;tests/sim/tpm-ceremony-guard.test.mjs;tests/tooling/guard-doc-counts.test.mjs;tests/tooling/guard-project-state.test.mjs;tests/tooling/merge-status.test.mjs
+docs/DEPLOYMENT.md,docs/DEPLOYMENT.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-deployment.mjs
+docs/EMERGENCY_DRILL.md,docs/EMERGENCY_DRILL.md,نعم,ACCESS_EXISTS,1,0,0,9,0,10,اعتماد تنفيذ حقيقي,scripts/guard-emergency.mjs;tests/tooling/guard-emergency.test.mjs
+docs/ENVIRONMENT.md,docs/ENVIRONMENT.md,نعم,ACCESS_EXISTS,2,0,0,11,6,19,اعتماد تنفيذ حقيقي,scripts/guard-environment.mjs;src/environment/spawn-surface.mjs;tests/environment/spawn-surface.test.mjs;tests/environment/tool-readiness.test.mjs;tests/fixtures/project-memory/doc-25/wl-115.damaged.txt;tests/fixtures/project-memory/doc-25/wl-115.original.txt
+docs/EVENTS.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/events/event-bus.test.mjs
+docs/EXECUTION_RUNTIME.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/execution/db-recovery.mjs
+docs/EXTERNAL_REVIEW_PACK.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/docs/external-review-pack.test.mjs
+docs/FUTURE_SCIENCE_REGISTRY.md,,لا,MENTION_ONLY,0,0,0,3,0,3,ذكر فقط — لا اعتماد تنفيذ,scripts/build-seed.mjs
+docs/HANDOFF.md,docs/HANDOFF.md,نعم,ACCESS_EXISTS,2,0,0,10,3,15,اعتماد تنفيذ حقيقي,scripts/gen-unified-register.mjs;scripts/guard-doc-counts.mjs;scripts/lib/project-state.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/fixtures/project-memory/incident-255/wl-330.entry.txt;tests/fixtures/project-memory/incident-255/wl-331.entry.t
+docs/INCIDENT_RESPONSE.md,docs/INCIDENT_RESPONSE.md,نعم,ACCESS_EXISTS,1,0,0,3,0,4,اعتماد تنفيذ حقيقي,scripts/guard-incident-response.mjs
+docs/INFERENCE.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,src/inference/adapters/https.mjs;src/inference/quota.mjs;tests/inference/quota-binding.test.mjs
+docs/INSTITUTIONAL_OPERATING_MODEL.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/institutions/mandate.mjs
+docs/KING_AUTHENTICATION.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/authn/king-auth.test.mjs
+docs/OPERATIONS_CENTER.md,docs/OPERATIONS_CENTER.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-operations.mjs
+docs/PERSISTENCE.md,docs/PERSISTENCE.md,نعم,ACCESS_EXISTS,1,0,0,3,0,4,اعتماد تنفيذ حقيقي,tests/persistence/schema.test.mjs
+docs/POLICY_MODEL.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/policy/model.mts
+docs/PROJECT_STATUS.md,,لا,ACCESS_MISSING,1,0,0,0,0,1,قراءة فعلية لهدف غير موجود — فشل صامت محتمل,scripts/guard-royal-decision.mjs
+docs/READINESS.md,,لا,MENTION_ONLY,0,0,0,5,0,5,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-readiness.mjs;tests/tooling/guard-readiness.test.mjs
+docs/READINESS_REPORT.md,docs/READINESS_REPORT.md,نعم,ACCESS_EXISTS,3,0,0,13,5,21,اعتماد تنفيذ حقيقي,scripts/guard-readiness.mjs;scripts/readiness-report.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/fixtures/project-memory/doc-25/README.md;tests/fixtures/project-memory/doc-25/wl-115.original.txt;tests/fixtures/project-memory/doc-25/wl-282.dama
+docs/RECOVERY.md,docs/RECOVERY.md,نعم,ACCESS_EXISTS,1,0,0,15,0,16,اعتماد تنفيذ حقيقي,scripts/guard-recovery.mjs;scripts/recovery-drill.mjs;scripts/restore.mjs;tests/helpers/pg.mjs;tests/persistence/restore-atomicity.test.mjs
+docs/REGIONS.md,docs/REGIONS.md,نعم,ACCESS_EXISTS,1,0,0,6,0,7,اعتماد تنفيذ حقيقي,scripts/guard-regions.mjs
+docs/REMAINING_WORK.md,,لا,MENTION_ONLY,0,0,0,43,6,49,ذكر فقط — لا اعتماد تنفيذ,scripts/chaos-drill.mjs;scripts/deploy.mjs;scripts/guard-chaos.mjs;scripts/guard-cost-capacity.mjs;scripts/guard-emergency.mjs;scripts/guard-events.mjs;scripts/guard-federation.mjs;scripts/guard-institutions.mjs;scripts/guard-judiciary.mjs;scripts/guard-legisl
+docs/RETENTION.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-retention.mjs
+docs/ROOT_OF_TRUST.md,docs/ROOT_OF_TRUST.md,نعم,ACCESS_EXISTS,1,0,2,14,6,23,اعتماد تنفيذ حقيقي,scripts/guard-doc-counts.mjs;tests/docs/security-docs.test.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/fixtures/project-memory/doc-25/wl-115.damaged.txt;tests/fixtures/project-memory/doc-25/wl-115.original.txt;tests/fixtures/project-memory/inc
+docs/ROYAL_CONSOLE.md,docs/ROYAL_CONSOLE.md,نعم,ACCESS_EXISTS,1,0,0,4,0,5,اعتماد تنفيذ حقيقي,scripts/guard-console.mjs;src/authn/king-auth.mjs;src/console/royal-console.mjs;tests/console/royal-console.test.mjs
+docs/ROYAL_DECISION_PACKET.md,,لا,MENTION_ONLY,0,0,0,6,0,6,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-royal-decision.mjs;scripts/royal-decision-packet.mjs;tests/royal/decision-attestations.test.mjs;tests/royal/decision-packet.test.mjs;tests/tooling/guard-authorization.test.mjs
+docs/SCHEDULING.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/scheduler.mjs
+docs/SERVICE_LEVELS.md,docs/SERVICE_LEVELS.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-service-levels.mjs
+docs/STATE_TREE_CATALOG.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/generate-registries.mjs
+docs/TELEMETRY.md,docs/TELEMETRY.md,نعم,ACCESS_EXISTS,1,0,0,2,0,3,اعتماد تنفيذ حقيقي,scripts/guard-telemetry.mjs
+docs/THREAT_MODEL.md,,لا,MENTION_ONLY,0,0,0,18,0,18,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-filecount.mjs;src/root-of-trust/production-runtime.mts;tests/docs/security-docs.test.mjs;tests/fence/connection-map.test.mjs;tests/tooling/guard-project-state.test.mjs
+docs/TIME.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/time-attest.mjs
+docs/TRANSPORT.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-transport.mjs;scripts/serve-state.mjs
+docs/TYPING_STANDARD.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/root-of-trust/identity.mts
+docs/adr/0001-postgresql.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/persistence/db.mjs
+docs/adr/0002-hsm-eddsa-oid.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/pkcs11-keygen.mjs
+docs/adr/0003-hsm-f06-f07-key-rotation.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/pkcs11-f05-verify.test.mjs
+docs/adr/0006-state-manifest-seal-and-anti-rollback-limit.md,,لا,MENTION_ONLY,0,0,0,7,0,7,ذكر فقط — لا اعتماد تنفيذ,src/root-of-trust/production-runtime.mts;src/root-of-trust/state-manifest.mts;tests/root-of-trust/replay-limit.test.mjs;tests/root-of-trust/round-3-remediation.test.mjs;tests/root-of-trust/round-4-halt-log-witness.test.mjs
+docs/adr/0007-annex-e-production-backend-design.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/adr/0007-annex-e-gate-states.test.mjs
+docs/adr/0007-annex-f-windows11-tbs-qualification.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/sim/win11-qualification.test.mjs
+docs/adr/0007-x.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/tooling/guard-project-state.test.mjs
+docs/adr/0008-environment-bootstrap-ledger.md,,لا,MENTION_ONLY,0,0,0,1,2,3,ذكر فقط — لا اعتماد تنفيذ,src/environment/ledger-chain.mjs;tests/fixtures/project-memory/doc-25/wl-115.damaged.txt;tests/fixtures/project-memory/doc-25/wl-115.original.txt
+docs/adr/0099-new.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/skip-baseline-scope.test.mjs
+docs/adr/ADR-hsm-eddsa-oid.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,scripts/pkcs11-oids.mjs
+docs/audit/work-log-id-map.md,docs/audit/work-log-id-map.md,نعم,ACCESS_EXISTS,1,0,0,4,1,6,اعتماد تنفيذ حقيقي,scripts/guard-work-log-ids.mjs;tests/fixtures/project-memory/incident-255/wl-331.entry.txt;tests/tooling/guard-project-state.test.mjs;tests/tooling/merge-status.test.mjs;tests/tooling/progress-guard.test.mjs
+docs/audits/WL-746-halt-ack-window.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/halt-ack-window-current.test.mjs
+docs/decisions/LIVE-39-mutation-blindness-analysis.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/live-39-dirsync-marks.sh
+docs/decisions/RISK-0054-freshness-source-decision.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/helpers/state-bound-socket-conformance.mjs
+docs/decisions/WL-510-council-retest-package.md,docs/decisions/WL-510-council-retest-package.md,نعم,ACCESS_EXISTS,1,0,0,1,0,2,اعتماد تنفيذ حقيقي,tests/docs/wl-510-council-retest-package.test.mjs
+docs/decisions/WL-640-restore-pump-unresponsive-server.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/bench/restore-tcp-fault-probe.mjs;tests/persistence/restore-admin-partition.test.mjs
+docs/decisions/WL-670-live-80-factor-secrets.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/authn/factor-secrets-credential-dir.mjs
+docs/decisions/WL-673-live-81-vision-and-inputs.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,src/egress/https-transport.mjs;tests/notifications/live81-owner-inputs-fail-closed.test.mjs
+docs/decisions/WL-681-owner-reviewer-decision-package.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,tests/sim/tpm-ceremony-guard.test.mjs
+docs/decisions/WL-701-live-81-composition-contracts.md,,لا,MENTION_ONLY,0,0,0,5,0,5,ذكر فقط — لا اعتماد تنفيذ,src/egress/attempt-facts.mjs;src/notifications/incident-sender.mjs;tests/egress/wl715-attempt-facts.test.mjs;tests/notifications/live81-telegram-composition.test.mjs;tests/notifications/live91-dispatcher-audit.test.mjs
+docs/external-review/M11.04-round-2-findings-matrix.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/round-2-remediation.test.mjs
+docs/external-review/M11.05-round-1-plan.md,,لا,MENTION_ONLY,0,0,0,8,0,8,ذكر فقط — لا اعتماد تنفيذ,scripts/measure-skip-baseline.mjs;tests/external-review/measure-api.test.mjs;tests/external-review/ops-1-adversarial.test.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/external-review/skip-baseline.test.mjs;tests/helpers/skip-baseline-fixture.mj
+docs/external-review/M11.06-round-2-plan.md,,لا,MENTION_ONLY,0,0,0,4,0,4,ذكر فقط — لا اعتماد تنفيذ,tests/external-review/measure-api.test.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/external-review/skip-baseline.test.mjs
+docs/external-review/evidence/WL-099-full-snapshot-replay.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/replay-limit.test.mjs
+docs/external-review/missing-plan.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/ops-1-adversarial.test.mjs
+docs/external-review/options/2026-09-30-r3-a-01-ext-6-options.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/root-of-trust/freshness-socket.mts
+docs/external-review/plan.md,,لا,MENTION_ABSENT,0,0,0,12,17,29,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/ops-1-adversarial.test.mjs
+docs/external-review/reports/M11.04-round-2-model-council-report-claude-opus-5-0.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/round-2-remediation.test.mjs
+docs/external-review/reports/M11.04-round-2-model-council-report-grok-4-6.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/round-2-remediation.test.mjs
+docs/external-review/reports/M11.04-round-3-model-council-report-gpt-5-6-terra.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/round-3-remediation.test.mjs
+docs/external-review/reports/M11.04-round-4-model-council-report-gpt-6-astra.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/round-4-halt-log-witness.test.mjs
+docs/external-review/reports/M11.04-round-6-model-council-report-claude-sonnet-5-0.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/replay-limit.test.mjs
+docs/external-review/reports/M11.04-round-6-model-council-report-gpt-5-6-luna.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/root-of-trust/replay-limit.test.mjs
+docs/external-review/reports/M11.04-round-8-model-council-report-gpt-6-sol.md,,لا,FIXTURE_ONLY,0,0,0,0,1,1,عيّنة اختبار — ليست اعتماداً,tests/fixtures/project-memory/doc-25/wl-283.original.txt
+docs/external-review/reports/M11.05-round-2-model-council-report-gpt-6-sol.md,,لا,FIXTURE_ONLY,0,0,0,0,1,1,عيّنة اختبار — ليست اعتماداً,tests/fixtures/project-memory/doc-25/wl-283.original.txt
+docs/external-review/reports/M11.05-round-7-model-council-report-claude-opus-5-5.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/docs/wl-510-council-retest-package.test.mjs
+docs/external-review/reports/M11.05-round-7-model-council-report-gpt-6-1-sol.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/docs/wl-510-council-retest-package.test.mjs
+docs/external-review/reports/M11.06-round-7-model-council-report-gpt-6-astra.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,src/identity/capability-grant-store.mjs
+docs/guide.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/skip-baseline-scope.test.mjs
+docs/ops/capacity.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/execution/stress.test.mjs
+docs/ops/restore-tcp-limits-2026-11-29.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/persistence/restore-admin-partition.test.mjs
+docs/ops/wl642-rls-initplan-midstatement-2026-11-30.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/fence/rls-initplan-midstatement.test.mjs
+docs/ops/wl650-live75-halted-readers-2026-12-01.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/fence/rls-halted-readers.test.mjs
+docs/ops/wl654-live78-server-side-cleanup-2026-12-02.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,scripts/restore.mjs
+docs/reviews/WL-686/security-rereview.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,tests/egress/egress-gate-hardening.test.mjs;tests/tooling/guard-inference-i13.test.mjs
+docs/reviews/WL-687/ops-818d6200.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/guard-incident-response.mjs;tests/tooling/guard-incident-response-r13.test.mjs
+docs/reviews/WL-688/security.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/door/production-entry-factor-secrets.test.mjs
+docs/reviews/WL-693/review-9059d3af.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-incident-response-r13.test.mjs
+docs/roadmap/02-baseline-audit.md,docs/roadmap/02-baseline-audit.md,نعم,ACCESS_EXISTS,1,0,0,4,0,5,اعتماد تنفيذ حقيقي,scripts/guard-progress.mjs;scripts/progress-facts.mjs;tests/docs/security-docs.test.mjs;tests/tooling/guard-project-state.test.mjs;tests/tooling/progress-guard.test.mjs
+docs/roadmap/03-roadmap-to-100.md,docs/roadmap/03-roadmap-to-100.md,نعم,ACCESS_EXISTS,3,0,0,16,0,19,اعتماد تنفيذ حقيقي,scripts/guard-doc-counts.mjs;scripts/guard-filecount.mjs;scripts/guard-progress.mjs;scripts/progress-facts.mjs;src/royal-decision/attestations.mjs;tests/docs/external-review-pack.test.mjs;tests/readiness/report.test.mjs;tests/royal/decision-attestations.test.m
+docs/roadmap/04-execution-playbook.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-project-state.test.mjs
+docs/roadmap/05-work-log.md,docs/roadmap/05-work-log.md,نعم,ACCESS_EXISTS,9,0,0,44,7,60,اعتماد تنفيذ حقيقي,scripts/guard-chaos.mjs;scripts/guard-doc-counts.mjs;scripts/guard-readiness.mjs;scripts/guard-status-freshness.mjs;scripts/guard-version.mjs;scripts/guard-work-log-ids.mjs;scripts/lib/project-state.mjs;src/chaos/deviation.mjs;tests/chaos/drill.test.mjs;tests/
+docs/roadmap/06-debt-register.md,docs/roadmap/06-debt-register.md,نعم,ACCESS_EXISTS,13,0,0,40,6,59,اعتماد تنفيذ حقيقي,scripts/gen-unified-register.mjs;scripts/guard-doc-counts.mjs;scripts/lib/doc-count-facts.mjs;src/console/sovereign-writer.mjs;tests/external-review/skip-baseline-scope.test.mjs;tests/fixtures/project-memory/doc-25/wl-222.damaged.txt;tests/fixtures/project-mem
+docs/roadmap/UNIFIED_DEBT_REGISTER.md,,لا,MENTION_ONLY,0,0,0,2,0,2,ذكر فقط — لا اعتماد تنفيذ,scripts/gen-unified-register.mjs
+document-1-state-definition-5000-lines.md,,لا,MENTION_ONLY,0,0,0,3,0,3,ذكر فقط — لا اعتماد تنفيذ,scripts/build-seed.mjs
+document-3-launch-phases-5000-lines.md,,لا,MENTION_ONLY,0,0,0,3,0,3,ذكر فقط — لا اعتماد تنفيذ,scripts/build-seed.mjs
+institutions/INSTITUTION_INDEX.md,,لا,MENTION_ONLY,0,0,0,6,0,6,ذكر فقط — لا اعتماد تنفيذ,scripts/build-seed.mjs;scripts/generate-registries.mjs
+sim/channel/README.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/sim/tpm-tear-states.test.mjs
+src/vendor/readme.md,,لا,MENTION_ABSENT,0,0,0,1,0,1,ذكر لمسار غير موجود — لا أثر تنفيذي,tests/external-review/skip-baseline-scope.test.mjs
+summary.md,,لا,FIXTURE_ONLY,0,0,0,0,4,4,عيّنة اختبار — ليست اعتماداً,tests/tooling/ci-gates.test.mjs
+tests/fixtures/project-memory/doc-25/README.md,,لا,MENTION_ONLY,0,0,0,1,0,1,ذكر فقط — لا اعتماد تنفيذ,tests/tooling/guard-project-state.test.mjs
+tests/fixtures/roughtime/PROVENANCE.md,tests/fixtures/roughtime/PROVENANCE.md,نعم,ACCESS_EXISTS,1,0,0,4,0,5,اعتماد تنفيذ حقيقي,scripts/guard-time.mjs;tests/time/roughtime.test.mjs;tests/tooling/guard-time.test.mjs
