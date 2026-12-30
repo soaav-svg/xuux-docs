@@ -1,0 +1,5 @@
+الشظية,الإشارات,الدليل
+-001-01/README.md,1,scripts/lib/skip-baseline-scope.mjs:19
+-gemini-3-8-flash.md,1,tests/fixtures/project-memory/doc-25/wl-283.original.txt:17
+-plan.md,3,tests/docs/external-review-pack.test.mjs:607;tests/docs/external-review-pack.test.mjs:627;tests/docs/external-review-pack.test.mjs:640
+///opt/xuux/operations/systemd/README.md,1,tests/operations/systemd-production-unit.test.mjs:238
