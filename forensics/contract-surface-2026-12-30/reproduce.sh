@@ -1,18 +1,31 @@
 #!/usr/bin/env bash
-# إعادة إنتاج خريطة سطح العقد عند SHA محدد. يتطلب نسخة من soaav-svg/xoox.
-# الاستخدام: bash reproduce.sh [SHA]
+# إعادة إنتاج جدول سطح العقد ومقارنته بالمودع بايتاً ببايت.
+# الاستخدام: bash reproduce.sh [SHA] [مسار نسخة xoox]
+#   الافتراضي: 5242bd70b1192fddf1db449b03417b29fd00dd6b و XOOX_REPO أو المجلد الحالي.
 set -euo pipefail
 SHA="${1:-5242bd70b1192fddf1db449b03417b29fd00dd6b}"
-cd "$(git rev-parse --show-toplevel)"
+REPO="${2:-${XOOX_REPO:-.}}"
+HERE="$(cd "$(dirname "$0")" && pwd)"
+TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
+
 echo "SHA: $SHA"
-echo "--- أهداف مميزة وإشارات ---"
-git grep -h -o -E "[A-Za-z0-9_./-]+\.md" "$SHA" -- scripts tests src | sort -u | wc -l
-git grep -h -o -E "[A-Za-z0-9_./-]+\.md" "$SHA" -- scripts tests src | wc -l
-echo "--- قراءات فعلية ---"
-git grep -n -E "(readFileSync|readFile\(|readOrEmpty|existsSync|statSync|openSync|readText)" "$SHA" -- scripts tests src | wc -l
-echo "--- نسخ ---"
-git grep -n -E "(cpSync|copyFileSync)" "$SHA" -- scripts tests src | wc -l
-echo "--- الحالة الوحيدة المؤكدة: قراءة هدف غير موجود ---"
-if git cat-file -e "$SHA:docs/PROJECT_STATUS.md" 2>/dev/null; then echo "موجود"; else echo "غير موجود — يطابق XC3-001/R2"; fi
-git log --all --oneline -- docs/PROJECT_STATUS.md | head -1 || true
-echo "(فراغ في السطر أعلاه = لم يوجد في أي تاريخ)"
+echo "REPO: $REPO"
+echo "--- توليد الجدول (يتضمن فحوص التناقض الآلية) ---"
+python3 "$HERE/classify.py" --sha "$SHA" --repo "$REPO" --selftest --out "$TMP/out.csv"
+
+echo "--- مقارنة بايتاً ببايت ---"
+if cmp -s "$TMP/out.csv" "$HERE/CORRECTED_CONTRACT_SURFACE_MAP.csv"; then
+  echo "BYTE-IDENTICAL: CORRECTED_CONTRACT_SURFACE_MAP.csv"
+else
+  echo "MISMATCH: CORRECTED_CONTRACT_SURFACE_MAP.csv"; cmp "$TMP/out.csv" "$HERE/CORRECTED_CONTRACT_SURFACE_MAP.csv" || true; exit 1
+fi
+if cmp -s "$TMP/out_FRAGMENTS.csv" "$HERE/EXCLUDED_FRAGMENTS.csv"; then
+  echo "BYTE-IDENTICAL: EXCLUDED_FRAGMENTS.csv"
+else
+  echo "MISMATCH: EXCLUDED_FRAGMENTS.csv"; exit 1
+fi
+
+echo "--- بصمات ---"
+sha256sum "$HERE/CORRECTED_CONTRACT_SURFACE_MAP.csv" "$TMP/out.csv" "$HERE/EXCLUDED_FRAGMENTS.csv"
+echo "--- الترميز ونهايات الأسطر ---"
+echo "UTF-8 بلا BOM؛ نهايات الأسطر LF فقط (لا CR). عدد أسطر CR: $(grep -c $'\r' "$HERE/CORRECTED_CONTRACT_SURFACE_MAP.csv" || true)"
